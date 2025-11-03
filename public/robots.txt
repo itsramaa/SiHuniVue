@@ -1,0 +1,19 @@
+# Robots.txt for SiHuni
+# Allow all search engines to index public pages
+
+User-agent: *
+Allow: /
+Allow: /about
+Allow: /faq
+Allow: /contact
+Allow: /privacy
+Allow: /terms
+
+# Disallow dashboard and authentication pages
+Disallow: /dashboard/
+Disallow: /auth/
+Disallow: /api/
+
+# Sitemap location
+Sitemap: https://sihuni.com/sitemap.xml
+
